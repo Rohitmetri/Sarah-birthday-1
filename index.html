@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sarah Di 💖 - A Magical Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="romanticMusic" preload="none">
+        <source src="music/romantic-birthday.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner hidden">
+        <div class="spinner"></div>
+        <p>Loading the magic...</p>
+    </div>
+
+    <!-- Welcome Section -->
+    <section id="welcome" class="welcome-section">
+        <div class="galaxy-background"></div>
+        <div class="welcome-content">
+            <div class="glowing-text-container">
+                <h1 class="glowing-title">
+                    <span class="glow-pink">🎂</span>
+                    <span class="glow-text">Happy Birthday</span>
+                    <span class="glow-gold">Sarah Di</span>
+                    <span class="glow-pink">💖</span>
+                </h1>
+                <p class="welcome-subtitle">A magical journey created with love</p>
+            </div>
+
+            <!-- Centered Circular Photo -->
+            <div class="photo-container">
+                <div class="glowing-circle">
+                    <div class="circle-frame">
+                        <img src="cover_photo.jpg" alt="Sarah Di" class="birthday-photo" loading="lazy">
+                    </div>
+                    <div class="circle-glow"></div>
+                </div>
+            </div>
+
+            <div class="welcome-controls">
+                <button id="musicToggle" class="control-btn glow-btn">
+                    <i class="fas fa-music"></i>
+                    <span>Play Music</span>
+                </button>
+                <button id="startJourney" class="control-btn main-btn">
+                    <span>✨ Begin the Magical Surprise ✨</span>
+                </button>
+                <button id="lightSync" class="control-btn glow-btn">
+                    <i class="fas fa-sync"></i>
+                    <span>Light Sync</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Optimized Particles Container -->
+        <div id="optimized-particles" class="optimized-particles"></div>
+    </section>
+
+    <!-- Memory Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="section-header">
+            <h2 class="section-title" data-aos="fade-up">🌸 Precious Memories 🌸</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">A collection of beautiful moments with Sarah Di</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Memory 1 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="2nd cover photo.jpeg" alt="Beautiful Smile" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Beautiful Smile 💖</div>
+            </div>
+
+            <!-- Memory 2 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="photo-frame">
+                    <img src="WhatsApp Image 2025-06-29 at 7.04.42 PM (1).jpeg" alt="Lovely Moments" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Lovely Moments 🌸</div>
+            </div>
+
+            <!-- Memory 3 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="photo-frame">
+                    <img src="with sarah di.jpg" alt="Sweet Memories" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Sweet Memories 🥰</div>
+            </div>
+
+            <!-- Memory 4 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="Sarah 1.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Special Times ✨</div>
+            </div>
+
+            <!-- Memory 5 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="photo-frame">
+                    <img src="sarah 2.jpg" alt="Joyful Memories" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Joyful Memories 🎉</div>
+            </div>
+
+            <!-- Memory 6 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="photo-frame">
+                    <img src="sarah 3.jpg" alt="Beautiful Soul" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Beautiful Soul 🌟</div>
+            </div>
+
+            <!-- Memory 7 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="Sarah 4.jpg" alt="Happy Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Happy Times 😊</div>
+            </div>
+
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="college.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">College Time ✨</div>
+            </div>
+
+
+
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="teenage.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Teenage Times ✨</div>
+            </div>
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="dp.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Latest photo ✨</div>
+            </div>
+
+               <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="with nani.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Memories with Nani ✨</div>
+            </div>
+
+
+             
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="with family.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Memories with MOM AND DAD ❤️ ✨</div>
+            </div>
+
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="with sis.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Memories With sisters  ❤️ ✨</div>
+            </div>
+
+            
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="sarah 5.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Such a cutie with that smile 😍💖 ✨</div>
+            </div>
+
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="college 2.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Her smile says it all ❤️ ✨</div>
+            </div>
+
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="in village.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption"> Adventures ✨</div>
+            </div>
+
+
+
+             <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="photo-frame">
+                    <img src="Snapchat-322246227.jpg" alt="Special Times" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Nights times✨</div>
+            </div>
+
+
+
+            <!-- Memory 8 -->
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="photo-frame">
+                    <img src="photo sa st.jpg" alt="Forever Amazing" class="gallery-photo" loading="lazy">
+                    <div class="photo-overlay">
+                        <button class="view-btn">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo-caption">Forever Amazing 💕</div>
+            </div>
+        </div>
+
+        <!-- Gallery Message -->
+        <div class="gallery-message" data-aos="fade-up" data-aos-delay="600">
+            <p class="message-text">💖 Every memory with you is a beautiful story, Sarah Di 💖</p>
+        </div>
+
+        <!-- Lightbox Modal -->
+        <div id="galleryLightbox" class="lightbox">
+            <div class="lightbox-content">
+                <button class="lightbox-close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <img class="lightbox-image" id="lightboxImage" alt="Enlarged view">
+                <div class="lightbox-caption" id="lightboxCaption"></div>
+                <button class="lightbox-nav lightbox-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="lightbox-nav lightbox-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Wall Section -->
+    <section id="wishes" class="section wishes-section">
+        <div class="section-header">
+            <h2 class="section-title">Birthday Wishes Wall 💝</h2>
+            <p class="section-subtitle">Sweet messages from loved ones</p>
+        </div>
+
+        <div class="wishes-container" id="wishesContainer">
+            <!-- Wishes will be populated by JavaScript -->
+        </div>
+
+        <div class="add-wish-container">
+            <button id="addWishBtn" class="add-wish-btn glow-btn">
+                <i class="fas fa-plus"></i>
+                Add Your Wish 💬
+            </button>
+            
+            <div id="wishForm" class="wish-form hidden">
+                <textarea id="wishMessage" placeholder="Write your heartfelt wish for Sarah Di..." maxlength="200"></textarea>
+                <input type="text" id="wishAuthor" placeholder="Your name (optional)">
+                <div class="wish-form-controls">
+                    <button id="submitWish" class="submit-btn">Send Wish ✨</button>
+                    <button id="cancelWish" class="cancel-btn">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cinematic Timeline -->
+    <section id="timeline" class="section timeline-section">
+        <div class="section-header">
+            <h2 class="section-title">Our Beautiful Journey 📅</h2>
+            <p class="section-subtitle">A timeline of precious moments</p>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2015</div>
+                    <h3 class="timeline-title">Beautiful Beginnings</h3>
+                    <p class="timeline-description">Those precious childhood memories that started it all</p>
+                    <div class="timeline-image">
+                        <img src="with dad.jpg" alt="Childhood Memory" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2017</div>
+                    <h3 class="timeline-title">Teenage Times</h3>
+                    <p class="timeline-description">Adventures and laughter through the years</p>
+                    <div class="timeline-image">
+                        <img src="sarah 3.jpg" alt="Teen Years" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2020</div>
+                    <h3 class="timeline-title">Creating memories</h3>
+                    <p class="timeline-description">“A smile that’s pure magic 💕✨” </p>
+                    <div class="timeline-image">
+                        <img src="sarah 2.jpg" alt="Special Moments" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2024</div>
+                    <h3 class="timeline-title">Amazing You</h3>
+                    <p class="timeline-description">The wonderful person you've become today</p>
+                    <div class="timeline-image">
+                        <img src="2nd cover photo.jpeg" alt="Today" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secret Gift Box -->
+    <section id="gift" class="section gift-section">
+        <div class="section-header">
+            <h2 class="section-title">Special Surprise 🎁</h2>
+            <p class="section-subtitle">Click to reveal your magical gift</p>
+        </div>
+
+        <div class="gift-container">
+            <div id="giftBox" class="gift-box">
+                <div class="gift-lid"></div>
+                <div class="gift-body">
+                    <div class="gift-bow"></div>
+                    <div class="gift-ribbon"></div>
+                </div>
+            </div>
+
+            <div id="surpriseMessage" class="surprise-message hidden">
+                <div class="message-content glass-card">
+                    <div class="message-icon">💖</div>
+                    <h3 id="randomMessage">You're the best sister ever!</h3>
+                    <p class="message-subtext">With all my love and warmest wishes on your special day</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Surprise Generator -->
+    <section id="surprise" class="section surprise-section">
+        <div class="section-header">
+            <h2 class="section-title">Magical Surprise Generator ✨</h2>
+            <p class="section-subtitle">Click to create instant birthday magic</p>
+        </div>
+
+        <div class="surprise-container">
+            <button id="generateSurprise" class="surprise-generator-btn">
+                <span class="btn-sparkle">✨</span>
+                Generate a Surprise
+                <span class="btn-sparkle">✨</span>
+            </button>
+
+            <div id="surpriseOutput" class="surprise-output"></div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section id="countdown" class="section countdown-section">
+        <div class="section-header">
+            <h2 class="section-title">Until Next Birthday 🎂</h2>
+            <p class="section-subtitle">Counting down to more beautiful memories</p>
+        </div>
+
+        <div class="countdown-container">
+            <div class="countdown-unit">
+                <div class="flip-card">
+                    <div class="flip-top" id="daysTop">00</div>
+                    <div class="flip-bottom" id="daysBottom">00</div>
+                </div>
+                <div class="unit-label">Days</div>
+            </div>
+            
+            <div class="countdown-separator">:</div>
+            
+            <div class="countdown-unit">
+                <div class="flip-card">
+                    <div class="flip-top" id="hoursTop">00</div>
+                    <div class="flip-bottom" id="hoursBottom">00</div>
+                </div>
+                <div class="unit-label">Hours</div>
+            </div>
+            
+            <div class="countdown-separator">:</div>
+            
+            <div class="countdown-unit">
+                <div class="flip-card">
+                    <div class="flip-top" id="minutesTop">00</div>
+                    <div class="flip-bottom" id="minutesBottom">00</div>
+                </div>
+                <div class="unit-label">Minutes</div>
+            </div>
+            
+            <div class="countdown-separator">:</div>
+            
+            <div class="countdown-unit">
+                <div class="flip-card">
+                    <div class="flip-top" id="secondsTop">00</div>
+                    <div class="flip-bottom" id="secondsBottom">00</div>
+                </div>
+                <div class="unit-label">Seconds</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Chatbot -->
+    <div id="chatbot" class="chatbot">
+        <div class="chatbot-bubble">
+            <div class="bubble-content">
+                Hi! I'm your Birthday Assistant 💖
+            </div>
+        </div>
+        <button id="chatbotToggle" class="chatbot-toggle">
+            <i class="fas fa-heart"></i>
+        </button>
+
+        <div id="chatbox" class="chatbox hidden">
+            <div class="chatbox-header">
+                <h4>Birthday Assistant 💖</h4>
+                <button id="closeChatbox" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbox-messages" id="chatMessages">
+                <div class="message bot-message">
+                    Hi there! I'm here to make Sarah Di's birthday extra special! 💫
+                </div>
+            </div>
+            <div class="chatbox-input">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="sendMessage" class="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ending Section -->
+    <section id="ending" class="section ending-section">
+        <div class="ending-content">
+            <div class="final-message glass-card">
+                <div class="heart-pulse">💖</div>
+                <h2>Sarah Di, you're loved beyond words 💖</h2>
+                <p class="ending-subtext">
+                    From your brother Rohit
+                </p>
+                
+                <div class="signature">
+                    Made with ❤️ by Rohit for his amazing sister Sarah Di
+                </div>
+
+                <div class="ending-controls">
+                    <button id="replaySurprise" class="replay-btn glow-btn">
+                        <i class="fas fa-redo"></i>
+                        Replay Surprise
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Candles -->
+        <div class="floating-candles">
+            <div class="candle"></div>
+            <div class="candle"></div>
+            <div class="candle"></div>
+            <div class="candle"></div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
